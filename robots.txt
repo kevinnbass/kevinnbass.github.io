@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://kevinnbass.github.io/frontier-ledger/sitemap.xml

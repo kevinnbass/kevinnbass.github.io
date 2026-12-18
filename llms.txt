@@ -4,15 +4,29 @@
 
 This file describes Frontier Ledger, the site at https://kevinnbass.github.io/frontier-ledger/ . Other sites at this address are not described here.
 
-The site is a JavaScript app. Its pages have addresses such as `#/member/king`, which a program that does not run JavaScript cannot read. Use the plain pages below.
+The site is a JavaScript app. Its pages have addresses such as `#/member/king`, which a program that does not run JavaScript cannot read. Every link below is a plain file that needs no JavaScript.
 
-## Plain pages
+## Start here
 
-- [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the funding directory of the Congress section for the November 26, 2026 roster, as one static page: members, committee panels, donors, campaign recipients, outside committees, AI bills, statements, joint letters and organizations.
-- [Reader guide](https://github.com/kevinnbass/frontier-ledger/blob/main/README.md): what each section holds and how to read the figures.
+- [The site's own guide for programs and AI agents](https://kevinnbass.github.io/frontier-ledger/llms.txt): what the site holds, every table with its address, how the tables join, and the counting limits.
+- [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its address, rows, bytes, sha256, key and joins; every column with its type and meaning; the sources.
+
+## If you can only fetch pages
+
+- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with a link to each member's plain page. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html.
+- One page per table: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.md. The table names are in the site's own guide above.
+- [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): joins and where the tables stop. Read it before summing or joining.
+- [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the site's pages as plain links.
+- [Sitemap](https://kevinnbass.github.io/frontier-ledger/sitemap.xml): every plain page.
+
+## If you can run code
+
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): the tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and every table as CSV.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json.
 
 ## Reading the records
 
 - A record is not an allegation. A contribution alone cannot establish why a member acted.
 - A gift by a person who lists a company as employer is that person's own gift.
-- Each source has its own dates and counting rules; the site's Methodology page and the reader guide state them.
+- Each source has its own dates and counting rules; the site's guide, its Methodology page and the [reader guide](https://github.com/kevinnbass/frontier-ledger/blob/main/README.md) state them.
