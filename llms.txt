@@ -1,0 +1,18 @@
+# Frontier Ledger
+
+> Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. Capitol Ledger is its section on Congress.
+
+This file describes Frontier Ledger, the site at https://kevinnbass.github.io/frontier-ledger/ . Other sites at this address are not described here.
+
+The site is a JavaScript app. Its pages have addresses such as `#/member/king`, which a program that does not run JavaScript cannot read. Use the plain pages below.
+
+## Plain pages
+
+- [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the funding directory of the Congress section for the November 26, 2026 roster, as one static page: members, committee panels, donors, campaign recipients, outside committees, AI bills, statements, joint letters and organizations.
+- [Reader guide](https://github.com/kevinnbass/frontier-ledger/blob/main/README.md): what each section holds and how to read the figures.
+
+## Reading the records
+
+- A record is not an allegation. A contribution alone cannot establish why a member acted.
+- A gift by a person who lists a company as employer is that person's own gift.
+- Each source has its own dates and counting rules; the site's Methodology page and the reader guide state them.
